@@ -1,0 +1,18 @@
+.site-header .navbar-brand {
+  letter-spacing: 0.3px;
+}
+
+.slide-img {
+  width: 100%;
+  height: 420px;         
+  object-fit: cover;     
+  object-position: center;
+  display: block;
+  border-radius: 12px;
+}
+
+@media (max-width: 575px) {
+  .slide-img {
+    height: 320px;
+  }
+}
